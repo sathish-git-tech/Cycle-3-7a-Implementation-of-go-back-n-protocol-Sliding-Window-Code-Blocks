@@ -1,4 +1,7 @@
 # 7a) Implementation of go-back-n protocol-Sliding Window
+## Name: SATHISH S
+## Reg No: 212223063006
+## Date : 8-12-2026
 Implementation of Go-Back-N Protocol – Sliding Window
 
 🎯 Aim
@@ -66,8 +69,8 @@ void main() {
 
     printf("\nAll frames sent successfully.\n");
 }
-🖥️ Sample Output
-<img width="1210" height="984" alt="code block 1" src="https://github.com/user-attachments/assets/e8e4b6d8-7bb3-454e-8e02-6349c08a432a" />
+🖥️ Output
+<img width="1645" height="876" alt="image" src="https://github.com/user-attachments/assets/734da75c-ba66-4e53-b898-ae421f870981" />
 
 ✅ Result
 
